@@ -1,0 +1,6 @@
+{
+  "name": "Awadh Express",
+  "description": "Lucknow's ultra-affordable logistics and food delivery app. Low-cost rates for customers and high-earnings commission model for riders with interactive live location tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
